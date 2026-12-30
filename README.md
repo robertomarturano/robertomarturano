@@ -5,6 +5,8 @@
 </picture>
 </p>
 
+# Home Assistant integrations by Roberto Marturano
+
 I design and build smart homes on [Home Assistant](https://www.home-assistant.io/). When a device only works inside its manufacturer's app, I write the integration that connects it to everything else.
 
 ## Need something built for your home?
