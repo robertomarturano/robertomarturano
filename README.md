@@ -36,6 +36,14 @@ Elica Connect Plus 1.0.0 builds on [elica-connect-ha](https://github.com/benedet
 
 ## Under the hood
 
-Python, Go, YAML and Jinja for the code. MQTT, Zigbee and REST APIs to talk to devices. Docker, AWS and Cisco networking underneath.
+I build Home Assistant integrations, mostly in Python, from working out how a device communicates to publishing a release you can install.
 
-I'm based in Italy, work in IT and technology distribution, and speak Italian and English. If my work is useful to you, you can [buy me a coffee](https://buymeacoffee.com/marturano).
+- **Connected to the real device:** I work with manufacturer cloud APIs, MQTT and SIP, with live updates wherever the device allows them.
+- **At home in Home Assistant:** you set everything up from the interface and get entities ready for automations, dashboards and Alexa.
+- **Made to keep running:** connections recover on their own, and diagnostics hide your personal data before you share them.
+
+I'm based in Italy and speak Italian and English.
+
+<p>
+<a href="https://buymeacoffee.com/marturano"><picture><source media="(max-width: 600px)" srcset="assets/coffee-mobile.svg" /><img src="assets/coffee.svg" width="100%" alt="Did my work help you? Buy me a coffee and help me keep these integrations going." /></picture></a>
+</p>
