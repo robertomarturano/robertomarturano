@@ -7,23 +7,28 @@
 
 # Home Assistant integrations by Roberto Marturano
 
-I design and build smart homes on [Home Assistant](https://www.home-assistant.io/). When a device only works inside its manufacturer's app, I write the integration that connects it to everything else.
+Some devices only work inside their manufacturer's app. I write the integrations that bring them into [Home Assistant](https://www.home-assistant.io/), so they work with the rest of your home. So far: BTicino, Legrand and Netatmo video intercoms, Elica range hoods and Setecna heating systems.
 
 ## Need something built for your home?
 
-I take on custom projects, from a single automation to a complete setup:
+I take on custom projects, from one stubborn device to a whole house:
 
-- **Custom integrations** for devices Home Assistant doesn't support yet, or supports badly
-- **Automations** for lighting, climate, security and energy
-- **Dashboards** designed for your phone, tablet or wall panel
-- **Voice control** with Alexa
+- **Custom integrations** for devices Home Assistant doesn't support yet, or only partly supports
+- **Automations** for lights, heating, security and energy use
+- **Dashboards** for your phone, tablet or wall panel, with Alexa voice control if you want it
 - **The foundations:** MQTT, Zigbee, IP cameras and the network they run on
 
 <p>
 <a href="https://www.robertomarturano.it/#en"><img src="assets/start-project.svg" width="330" alt="Start a custom project"></a>
 </p>
 
-Visit [robertomarturano.it](https://www.robertomarturano.it/#en) or write to [info@robertomarturano.it](mailto:info@robertomarturano.it). Tell me what you have and what you'd like it to do, and leave out passwords and access codes.
+Write to [info@robertomarturano.it](mailto:info@robertomarturano.it) in English or Italian, or visit [robertomarturano.it](https://www.robertomarturano.it/#en). Three things help me answer:
+
+1. The brand and model of the device
+2. The app you use to control it today
+3. What you'd like it to do in Home Assistant
+
+Please leave out passwords and access codes.
 
 ## Integrations I've built
 
@@ -38,13 +43,11 @@ Elica Connect Plus 1.0.0 builds on [elica-connect-ha](https://github.com/benedet
 
 ## Under the hood
 
-I build Home Assistant integrations, mostly in Python, from working out how a device communicates to publishing a release you can install.
+I take an integration all the way, from working out how a device communicates to a release you can install.
 
 - **Connected to the real device:** I work with manufacturer cloud APIs, MQTT and SIP, with live updates wherever the device allows them.
 - **At home in Home Assistant:** you set everything up from the interface and get entities ready for automations, dashboards and Alexa.
 - **Made to keep running:** connections recover on their own, and diagnostics hide your personal data before you share them.
-
-I'm based in Italy and speak Italian and English.
 
 <p>
 <a href="https://buymeacoffee.com/marturano"><picture><source media="(max-width: 600px)" srcset="assets/coffee-mobile.svg" /><img src="assets/coffee.svg" width="100%" alt="Did my work help you? Buy me a coffee and help me keep these integrations going." /></picture></a>
