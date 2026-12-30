@@ -1,56 +1,41 @@
-# Hi there, I'm Roberto 👋
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Roberto Marturano, Home Assistant expert. Custom integrations, automations and dashboards.">
+</picture>
+</p>
 
-**Smart Home Builder | Home Assistant Enthusiast | IT Professional**
+I design and build smart homes on [Home Assistant](https://www.home-assistant.io/). When a device only works inside its manufacturer's app, I write the integration that connects it to everything else.
 
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-<!--[Anthropic](https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=claude&logoColor=white)-->
-<!--![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)-->
-![Alexa](https://img.shields.io/badge/Amazon%20Alexa-00CAFF?style=for-the-badge&logo=amazonalexa&logoColor=white)
+## Need something built for your home?
 
-I design and build intelligent home automation systems, with a focus on integrating AI, computer vision, and enterprise-grade networking into Home Assistant. Based in Italy 🇮🇹, working in the IT & technology distribution industry.
+I take on custom projects, from a single automation to a complete setup:
 
----
+- **Custom integrations** for devices Home Assistant doesn't support yet, or supports badly
+- **Automations** for lighting, climate, security and energy
+- **Dashboards** designed for your phone, tablet or wall panel
+- **Voice control** with Alexa
+- **The foundations:** MQTT, Zigbee, IP cameras and the network they run on
 
-## 🚀 Latest Project
+<p>
+<a href="https://www.robertomarturano.it/#en"><img src="assets/start-project.svg" width="330" alt="Start a custom project"></a>
+</p>
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [`Elica Connect Plus`](https://github.com/marturano/elica-connect-plus) | Home Assistant custom integration for Elica connected kitchen hoods — control fan speed, lighting and monitor status directly from Home Assistant and Alexa devices | Home Assistant · Python · Alexa · HACS |
-| [`Setecna Reg Plus`](https://github.com/marturano/setecna-reg-plus) | Home Assistant custom application for Setecna Reg System — control climate, ACS and thermostat directly from Home Assistant and Alexa devices | Home Assistant · Python · Go · Alexa |
+Visit [robertomarturano.it](https://www.robertomarturano.it/#en) or write to [info@robertomarturano.it](mailto:info@robertomarturano.it). Tell me what you have and what you'd like it to do, and leave out passwords and access codes.
 
-## 🛠️ Skills & Technologies
+## Integrations I've built
 
-**Home Assistant Ecosystem**
-- Advanced YAML automations, scripts, blueprints & Jinja2 templating
-- HACS & custom integrations (LLM Vision, Amazon Devices, and more)
-- Home Assistant OS administration, debugging & log analysis
+<p>
+<a href="https://github.com/robertomarturano/ha-btdoor-security-plus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btdoor-dark.svg" /><img src="assets/btdoor-light.svg" width="400" alt="BTDoor Security+, release candidate. BTicino, Legrand and Netatmo video intercoms: calls, gate, diagnostics." /></picture></a>
+<a href="https://github.com/robertomarturano/ha-elica-connect-plus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/elica-dark.svg" /><img src="assets/elica-light.svg" width="400" alt="Elica Connect Plus, stable. Elica Connect range hoods: fan speed, lights and filter, in real time." /></picture></a>
+<a href="https://github.com/robertomarturano/setecna-reg-plus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/setecna-dark.svg" /><img src="assets/setecna-light.svg" width="400" alt="Setecna REG Plus, stable. Setecna REG heating and cooling: zones, hot water, energy meters." /></picture></a>
+<a href="https://www.robertomarturano.it/#en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/yours-dark.svg" /><img src="assets/yours-light.svg" width="400" alt="Your device next? Tell me what you own and what you want it to do in Home Assistant." /></picture></a>
+</p>
 
-**AI & Computer Vision**
-- LLM integration (Anthropic Claude) for vision-based automations
-- Amazon AWS Rekognition image and video automation integration 
-- Prompt engineering for smart home use cases
-- Cost-optimized cloud AI architectures (local trigger → cloud inference)
+Elica Connect Plus 1.0.0 builds on [elica-connect-ha](https://github.com/benedettosiddi/elica-connect-ha) by benedettosiddi. Setecna REG Plus is a fork of [homeassistant-addon-setecna](https://github.com/Ingordigia/homeassistant-addon-setecna) by ingordigia. All projects are independent and not affiliated with the manufacturers.
 
-**Protocols & Connectivity**
-- MQTT, REST APIs, webhooks
-- IP cameras (ONVIF, RTSP), Reolink ecosystem
-- Voice assistants & announcement pipelines (Alexa)
+## Under the hood
 
-**Infrastructure & Networking**
-- Enterprise networking (Cisco Catalyst, wireless LAN controllers)
-- AWS (IAM, CloudFormation, Rekognition)
-- Docker & containerized services
+Python, Go, YAML and Jinja for the code. MQTT, Zigbee and REST APIs to talk to devices. Docker, AWS and Cisco networking underneath.
 
-## 📫 Get in touch
-
-- 💬 Open to collaborating on Home Assistant integrations and AI-powered smart home projects
-- 🌍 I speak Italian and English
-
----
-
-⭐ *"Automate everything worth automating — locally first, cloud when it's smart."*
+I'm based in Italy, work in IT and technology distribution, and speak Italian and English. If my work is useful to you, you can [buy me a coffee](https://buymeacoffee.com/marturano).
