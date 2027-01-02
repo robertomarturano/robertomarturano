@@ -88,3 +88,7 @@ I take an integration all the way, from working out how a device communicates to
 - **Connected to the real device:** I work with manufacturer cloud APIs, MQTT and SIP, with live updates wherever the device allows them.
 - **At home in Home Assistant:** you set everything up from the interface and get entities ready for automations, dashboards and Alexa.
 - **Made to keep running:** connections recover on their own, and diagnostics hide your personal data before you share them.
+
+<p>
+<a href="https://buymeacoffee.com/marturano"><picture><source media="(max-width: 600px)" srcset="assets/coffee-mobile.svg" /><img src="assets/coffee.svg" width="100%" alt="Did my work help you? Buy me a coffee and help me keep these integrations going." /></picture></a>
+</p>
